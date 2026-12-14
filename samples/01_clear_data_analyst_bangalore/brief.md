@@ -1,91 +1,93 @@
 # Talent Market Brief: Data Analyst, Bangalore
-_Generated 2026-12-14 17:35 · country `us` · 50 postings analysed_
+_Generated 2026-12-14 21:17 · country `in` · 60 postings analysed_
 
 ## Summary
-Found 50 relevant postings for Data Analyst in Bangalore. 
+Bangalore’s Data Analyst market shows solid activity with 60 recent postings, 23 of which appeared in the last week. Salary data is sparse—only 4 postings reveal pay, with a median of INR 1.525 M—while the most sought‑after skills are Data Analytics, Data Quality and SQL.
 
 ## Hiring outlook: **Favourable**
-Moderate demand (50 postings) with standard pay levels.
+23 postings in the past week across 53 employers indicate ample talent supply for a common Data Analyst role.
 
 ## Key numbers
 | Metric | Value |
 |---|---|
-| Relevant postings analysed | 50 |
-| Live postings reported by the jobs API | 16074 |
-| Unique employers | 7 |
-| Posted in last 7 / 30 days | 46 / 48 |
-| Median posting age | 0.0 days |
-| Median salary (per year) | USD 103,900 |
-| Middle 50% salary | USD 88,350 – USD 119,450 |
-| Postings disclosing pay | 2 (4.0%) |
-| Adzuna-estimated salaries (excluded) | 48 |
+| Relevant postings analysed | 60 |
+| Live postings reported by the jobs API | 61 |
+| Unique employers | 53 |
+| Posted in last 7 / 30 days | 23 / 60 |
+| Median posting age | 10.0 days |
+| Median salary (per year) | INR 1,525,000 |
+| Middle 50% salary | INR 1,237,500 – INR 1,687,500 |
+| Postings disclosing pay | 4 (6.7%) |
+| Adzuna-estimated salaries (excluded) | 0 |
 
 ## Insights
 | # | Area | Finding | Postings | Confidence |
 |---|---|---|---|---|
-| 1 | Demand | 50 relevant postings from 7 employers; 46 posted in the last 7 days. | 50 | **High** |
-| 2 | Compensation | Median pay USD 103,900 per year from 2 postings that disclose pay. | 2 | **Low** |
-| 3 | Skills | Power BI is the most requested skill (6 postings). | 6 | **Low** |
+| 1 | Demand | Strong recent demand with 23 new postings in the last 7 days. | 23 | **Medium** |
+| 2 | Demand | Broad employer interest: 53 unique employers posted 60 openings. | 53 | **High** |
+| 3 | Compensation | Only 4 postings (6.7%) disclosed salary; median pay is INR 1,525,000 per year. | 4 | **Low** |
+| 4 | Skills | Data Analytics is the top‑requested skill, appearing in 4 postings (6.7%). | 4 | **Low** |
+| 5 | Skills | SQL features in 3 postings (5.0%) as a core technical requirement. | 3 | **Low** |
 
 _Confidence: High = 30+ postings behind the finding, Medium = 10–29, Low = under 10._
 
 ## Recommendations
 - **Job title:** Data Analyst
-- **Salary band:** USD 88,350 - USD 119,450 per year (middle 50% of 2 postings that disclose pay; median USD 103,900)
-- **Lead the job description with:** Power BI, Tableau
+- **Salary band:** INR 1,237,500 - INR 1,687,500 per year (middle 50% of 4 postings that disclose pay; median INR 1,525,000)
+- **Lead the job description with:** Data Analytics, Data Quality, SQL, Dashboards, Reporting
 
 ## Top skills (counted once per posting)
 | Skill | Postings | % of postings |
 |---|---|---|
-| Power BI | 6 | 12.0% |
-| Tableau | 6 | 12.0% |
+| Data Analytics | 4 | 6.7% |
+| Data Quality | 3 | 5.0% |
+| SQL | 3 | 5.0% |
+| Dashboards | 2 | 3.3% |
+| Reporting | 2 | 3.3% |
+| AI | 2 | 3.3% |
+| Regulatory Reporting | 2 | 3.3% |
+| Data Management | 2 | 3.3% |
+| Planview Platform | 2 | 3.3% |
+| Data & Reporting | 2 | 3.3% |
 
 ## Top hiring employers
 | Employer | Postings |
 |---|---|
-| Rural King | 39 |
-| Workada | 6 |
-| Mom's Meals | 1 |
-| Capital One | 1 |
-| Guidehouse | 1 |
-| Medical City Healthcare | 1 |
-| Vantor | 1 |
+| Eurofins GSC IT DC | 3 |
+| Smiths Detection | 2 |
+| Target | 2 |
+| Euromonitor | 2 |
+| JPMorganChase | 2 |
+| BlackRock | 2 |
+| Time Hack Consulting | 1 |
+| Aditi Tech Consulting Private Limited | 1 |
 
 ## Run notes
 - **Questions asked:** none (request was clear)
-- **Search plan:** titles ['Data Analyst'], location 'whole country', last 90 days, target 100 postings
+- **Search plan:** titles ['Data Analyst', 'Business Data Analyst', 'Data Insights Analyst', 'Data Reporting Analyst'], location 'Bangalore', last 30 days, target 100 postings
 - **Plan review:** not reviewed (plan review turned off)
-- **Fetch attempts:** 3 (raw postings returned: 50, relevant after filter + dedupe: 50)
-  - Broaden 1: date range -> last 60 days, titles without seniority words
-  - Broaden 2: location 'Bangalore' -> whole country, last 90 days, search full text
-- **Assumptions:**
-  - Intake LLM failed (NotFoundError); split the request on the comma instead.
+- **Fetch attempts:** 1 (raw postings returned: 61, relevant after filter + dedupe: 60)
+- **Assumptions:** none
 - **Data warnings:**
-  - Only 2 postings disclose pay; the salary range is thin evidence.
-  - 48 postings only had an Adzuna-estimated salary; these were excluded from pay figures.
-  - 2 batch(es) used keyword matching because the LLM failed.
-  - Search was broadened to the whole country, so some postings are outside the requested location.
-  - Jobs API issue handled: tool-calling model error: NotFoundError
-  - Jobs API issue handled: tool-calling model error: GoogleModelNotFoundError
-  - Jobs API issue handled: tool-calling model error: NotFoundError
-  - Brief LLM failed (NotFoundError); used a template brief from the numbers.
-- **Models:** main=groq/llama-3.3-70b-versatile, batch=groq/llama-3.1-8b-instant, fallback=google/gemini-2.5-flash
+  - Only 4 postings disclose pay; the salary range is thin evidence.
+  - 1 batch(es) used keyword matching because the LLM failed.
+- **Models:** main=groq/openai/gpt-oss-120b, batch=groq/openai/gpt-oss-20b, fallback=google/gemini-3.8-flash
 
 ## Evidence (sample of postings analysed — full list in brief.json)
 | Title | Company | Location | Posted | Annual salary |
 |---|---|---|---|---|
-| [Data Analyst](https://www.adzuna.com/land/ad/5989790754?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=AE53A528AB80AF50B64C13E735EB4FA0C62EC1A1) | Workada | Boulder, Boulder County | 2026-12-04 | n/a |
-| [Freelance Data Analyst](https://www.adzuna.com/land/ad/5998626736?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=A16039F15C6EFD78D093FA3B32D1651B5EE8696A) | Workada | US | 2026-12-10 | n/a |
-| [Data Analyst (Tableau)](https://www.adzuna.com/land/ad/5998616183?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CB2315CF5676E7E31838871249D7B6347CEBEB21) | Workada | US | 2026-12-10 | n/a |
-| [Data Analyst (Tableau)](https://www.adzuna.com/land/ad/5998657486?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CBA69D86C9F576E4A18818ED279C1494199835F3) | Workada | Portland, Cumberland County | 2026-12-10 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003370329?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=70FF9C5543D823C1203D0B15A259957EEF9989BD) | Rural King | Herborn, Shelby County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003370338?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=5210CCF5C2986ED1AFF855F3D93390CF9D791EB0) | Rural King | Greenup, Cumberland County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363478?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=10BF7794A0FF91AB62AD57214509A1FFDC1654E7) | Rural King | Gays, Moultrie County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363480?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=0E73A669821AD1C019DA0EC44EC9C1C8FBC86048) | Rural King | Lerna, Coles County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363488?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CD1DD0F2A94D6A2F76DCF23A8032776FDB498021) | Rural King | Mattoon, Coles County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363643?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=9B076DE01EE0A9F79BD2864F361824711A6BF682) | Rural King | Tuscola, Douglas County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363473?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=397DA2E1CC117B0612F3C3C9131E8703445213F1) | Rural King | Montrose, Effingham County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003363472?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=7EA07232B0E63407AD77C0605EC9A93334195B0C) | Rural King | Sumpter, Cumberland County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003370324?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=5DA7BFB6A4ADFEF0BC3C4D43D15CA20B3BEF48A4) | Rural King | Stewardson, Shelby County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003368433?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=090B78649956CECD805DD4DEAC2C8A4987BE9A2C) | Rural King | Arthur, Douglas County | 2026-12-14 | n/a |
-| [ERP Data Analyst](https://www.adzuna.com/land/ad/6003368442?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=E5B4D3DD9972B0F9E787AFB60996BAAEB0F4C8C2) | Rural King | Teutopolis, Effingham County | 2026-12-14 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=adef5351) | Eurofins GSC IT DC | Bangalore, Karnataka | 2026-11-18 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=adef5351) | Smiths Detection | Bangalore, Karnataka | 2026-12-01 | n/a |
+| [Sr. Data Analyst](https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=adef5351) | Time Hack Consulting | Bangalore, Karnataka | 2026-12-03 | INR 1,600,000 |
+| [Senior Data Analyst](https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=adef5351) | Smiths Detection | Bangalore, Karnataka | 2026-12-10 | n/a |
+| [Senior Data Analyst](https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=adef5351) | Eurofins GSC IT DC | Bangalore, Karnataka | 2026-12-04 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=adef5351) | Aditi Tech Consulting Private Limited | Bangalore, Karnataka | 2026-11-20 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=adef5351) | Gururo | Bangalore, Karnataka | 2026-11-20 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=adef5351) | ascendion | Bangalore, Karnataka | 2026-12-03 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=adef5351) | Zimmer Biomet | Bangalore, Karnataka | 2026-11-26 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=adef5351) | India’s first online school | Bangalore, Karnataka | 2026-12-04 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=adef5351) | IBM | Bangalore, Karnataka | 2026-11-29 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=adef5351) | Danaher Corporation | Bangalore, Karnataka | 2026-12-09 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=adef5351) | Kyndryl | Bangalore, Karnataka | 2026-12-12 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=adef5351) | Insight Global | Bangalore, Karnataka | 2026-12-12 | n/a |
+| [Data Analyst](https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=adef5351) | Cisco | Bangalore, Karnataka | 2026-12-12 | n/a |

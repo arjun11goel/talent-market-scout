@@ -1,86 +1,97 @@
-# Talent Market Brief: Engineer, Texas
-_Generated 2026-12-14 17:37 · country `us` · 44 postings analysed_
+# Talent Market Brief: Software Engineer, Austin
+_Generated 2026-12-14 21:20 · country `us` · 49 postings analysed_
 
 ## Summary
-Found 44 relevant postings for Engineer in Texas. 
+In Austin there are 49 active Software Engineer postings, with 27 added in the past week, indicating robust hiring activity. Salary data is thin—only 6 postings disclose pay—but the median salary is $181,500 per year (middle 50% $145k‑$197k). Employers most frequently seek Java, Python, C++, and strong communication skills.
 
-## Hiring outlook: **Favourable**
-Moderate demand (44 postings) with standard pay levels.
+## Hiring outlook: **Competitive**
+27 postings were added in the last 7 days across 27 unique employers, indicating many companies are actively seeking Software Engineers.
 
 ## Key numbers
 | Metric | Value |
 |---|---|
-| Relevant postings analysed | 44 |
-| Live postings reported by the jobs API | 10526 |
-| Unique employers | 18 |
-| Posted in last 7 / 30 days | 29 / 44 |
-| Median posting age | 5.0 days |
-| Median salary (per year) | USD 271,000 |
-| Middle 50% salary | USD 100,000 – USD 275,000 |
-| Postings disclosing pay | 13 (29.5%) |
-| Adzuna-estimated salaries (excluded) | 31 |
+| Relevant postings analysed | 49 |
+| Live postings reported by the jobs API | 413 |
+| Unique employers | 27 |
+| Posted in last 7 / 30 days | 27 / 49 |
+| Median posting age | 7.0 days |
+| Median salary (per year) | USD 181,500 |
+| Middle 50% salary | USD 145,000 – USD 197,000 |
+| Postings disclosing pay | 6 (12.2%) |
+| Adzuna-estimated salaries (excluded) | 43 |
 
 ## Insights
 | # | Area | Finding | Postings | Confidence |
 |---|---|---|---|---|
-| 1 | Demand | 44 relevant postings from 18 employers; 29 posted in the last 7 days. | 44 | **High** |
-| 2 | Compensation | Median pay USD 271,000 per year from 13 postings that disclose pay. | 13 | **Medium** |
-| 3 | Skills | Machine Learning is the most requested skill (1 postings). | 1 | **Low** |
+| 1 | Demand | 27 postings were added in the last week, showing strong recent hiring activity. | 27 | **Medium** |
+| 2 | Compensation | Only 6 postings disclosed salary, with a median of $181,500 per year (middle 50% $145k‑$197k). | 6 | **Low** |
+| 3 | Skills | Java appears in 4 postings, making it the most requested technical skill. | 4 | **Low** |
+| 4 | Skills | Python appears in 3 postings, highlighting demand for versatile scripting expertise. | 3 | **Low** |
 
 _Confidence: High = 30+ postings behind the finding, Medium = 10–29, Low = under 10._
 
 ## Recommendations
-- **Job title:** Engineer
-- **Salary band:** USD 100,000 - USD 275,000 per year (middle 50% of 13 postings that disclose pay; median USD 271,000)
-- **Lead the job description with:** Machine Learning
+- **Job title:** Software Engineer
+- **Salary band:** USD 145,000 - USD 197,000 per year (middle 50% of 6 postings that disclose pay; median USD 181,500)
+- **Lead the job description with:** Java, Python, C++, Communication, TypeScript
 
 ## Top skills (counted once per posting)
 | Skill | Postings | % of postings |
 |---|---|---|
-| Machine Learning | 1 | 2.3% |
+| Java | 4 | 8.2% |
+| C++ | 3 | 6.1% |
+| Python | 3 | 6.1% |
+| Communication | 3 | 6.1% |
+| TypeScript | 2 | 4.1% |
+| GCP | 2 | 4.1% |
+| CI/CD | 2 | 4.1% |
+| Linux | 1 | 2.0% |
+| Machine Learning | 1 | 2.0% |
+| Agile | 1 | 2.0% |
 
 ## Top hiring employers
 | Employer | Postings |
 |---|---|
-| IBM | 9 |
-| On Time Hire | 9 |
-| Momentum Power Corporation | 4 |
-| *US AMR-Jones Lang LaSalle Americas, Inc. | 4 |
-| Raytheon | 3 |
-| Core Group Resources | 3 |
-| Obrien Engineering Inc | 1 |
-| RE/SPEC Inc. | 1 |
+| Elastic | 12 |
+| Oracle Corporation | 3 |
+| Procore | 3 |
+| IBM | 2 |
+| Jobot | 2 |
+| Housecall Pro | 2 |
+| dbt Labs | 2 |
+| Charles Schwab | 2 |
 
 ## Run notes
-- **Questions asked:** none (request was clear)
-- **Search plan:** titles ['Engineer'], location 'Texas', last 30 days, target 100 postings
+- **Questions asked:** 2
+  - Q: Which kind of engineer: software, civil, mechanical, electrical or other?  
+    A: software
+  - Q: Should I cover the whole of Texas, or a specific city such as Austin, Dallas or Houston?  
+    A: specific city such as austin
+- **Search plan:** titles ['Software Engineer', 'Software Developer', 'Software Engineer I', 'Software Engineer II'], location 'Austin', last 30 days, target 100 postings
 - **Plan review:** approved by user
-- **Fetch attempts:** 1 (raw postings returned: 50, relevant after filter + dedupe: 44)
-- **Assumptions:**
-  - Intake LLM failed (NotFoundError); split the request on the comma instead.
+- **Fetch attempts:** 1 (raw postings returned: 50, relevant after filter + dedupe: 49)
+- **Assumptions:** none
 - **Data warnings:**
-  - 31 postings only had an Adzuna-estimated salary; these were excluded from pay figures.
+  - Only 6 postings disclose pay; the salary range is thin evidence.
+  - 43 postings only had an Adzuna-estimated salary; these were excluded from pay figures.
   - 2 batch(es) used keyword matching because the LLM failed.
-  - Jobs API issue handled: tool-calling model error: NotFoundError
-  - Jobs API issue handled: tool-calling model error: GoogleModelNotFoundError
-  - Brief LLM failed (NotFoundError); used a template brief from the numbers.
-- **Models:** main=groq/llama-3.3-70b-versatile, batch=groq/llama-3.1-8b-instant, fallback=google/gemini-2.5-flash
+- **Models:** main=groq/openai/gpt-oss-120b, batch=groq/openai/gpt-oss-20b, fallback=google/gemini-3.8-flash
 
 ## Evidence (sample of postings analysed — full list in brief.json)
 | Title | Company | Location | Posted | Annual salary |
 |---|---|---|---|---|
-| [Fire Protection Engineer](https://www.adzuna.com/details/6000049550?utm_medium=api&utm_source=adef5351) | Obrien Engineering Inc | Addison, Dallas | 2026-12-11 | n/a |
-| [Subsea Engineer](https://www.adzuna.com/details/5998255657?utm_medium=api&utm_source=adef5351) | Momentum Power Corporation | Woodside, Houston | 2026-12-10 | USD 100,000 |
-| [Instrumental & Control Engineer](https://www.adzuna.com/details/5998766548?utm_medium=api&utm_source=adef5351) | Momentum Power Corporation | Woodside, Houston | 2026-12-10 | USD 100,000 |
-| [Systems Safety Integration Engineer](https://www.adzuna.com/details/5998255698?utm_medium=api&utm_source=adef5351) | Momentum Power Corporation | Woodside, Houston | 2026-12-10 | USD 100,000 |
-| [Neutronics Core Design Engineer](https://www.adzuna.com/details/5998255653?utm_medium=api&utm_source=adef5351) | Momentum Power Corporation | Woodside, Houston | 2026-12-10 | USD 100,000 |
-| [Confluent - Principal Engineer](https://www.adzuna.com/land/ad/5996272928?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=BF1E42D05BD5512307E2C5C7BE87C7C4DD19884B) | IBM | Austin, Travis County | 2026-12-09 | USD 275,000 |
-| [Confluent - Principal Engineer](https://www.adzuna.com/land/ad/5996272942?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=CDC3823E551A121D7AB861BDD93896FD30621FB3) | IBM | Dallas, Texas | 2026-12-09 | USD 275,000 |
-| [Project Engineer](https://www.adzuna.com/land/ad/6002028525?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=FE9CC6BD0E339CB3BD35DAF033A3BFA6ABD0C6B5) | RE/SPEC Inc. | San Antonio, Bexar County | 2026-12-12 | n/a |
-| [Project Engineer](https://www.adzuna.com/land/ad/6003096387?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=C5B00FC07046B568F332C1740D228B01B535A0CD) | Montgomery Technology Systems | San Antonio, Bexar County | 2026-12-13 | n/a |
-| [Engineer, Project](https://www.adzuna.com/land/ad/5986416121?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=3E99FE0DA37BEC492346E6957B6257E2D0342B27) | Caturus Management Services, LLC | Houston, Harris County | 2026-12-02 | n/a |
-| [Project Engineer](https://www.adzuna.com/land/ad/6003126238?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=314533344AA67209389CBE0D6959798845D5089E) | Hillwood Development Company LLC | Fort Worth, Tarrant County | 2026-12-13 | n/a |
-| [Confluent - Senior Principal Engineer](https://www.adzuna.com/land/ad/5996272888?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=DA82D0F514367032F8012F02295021B95214F72A) | IBM | Austin, Travis County | 2026-12-09 | USD 271,000 |
-| [Project Engineer - Automations](https://www.adzuna.com/land/ad/5996205592?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=9AF6F67A9ABAD79B3FFE9E8ABF194CFE2DC25302) | ONE SHOT AUTOMATION LLC | San Antonio, Bexar County | 2026-12-09 | n/a |
-| [Project Engineer I](https://www.adzuna.com/land/ad/5998472959?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=5D4F4711178AECE06DCC13EE55016158C0733F8A) | On Time Hire | Atascocita, Harris County | 2026-12-10 | n/a |
-| [Project Engineer I](https://www.adzuna.com/land/ad/5990381688?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=FC4BF7AF80742FF31BC63DE979DD2CE8D95E8520) | On Time Hire | Jersey Village, Harris County | 2026-12-04 | n/a |
+| [Confluent - Staff Software Engineer - Infrastructure](https://www.adzuna.com/land/ad/5996272974?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3) | IBM | Austin, Travis County | 2026-12-09 | USD 230,000 |
+| [Confluent Senior Software Engineer II, Secure Compute](https://www.adzuna.com/land/ad/5996272946?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=94B383DE8325A9C39CCF333A8B7EE119C0489865) | IBM | Austin, Travis County | 2026-12-09 | USD 188,000 |
+| [Software Engineer](https://www.adzuna.com/land/ad/5975947797?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB) | Jobot | Austin, Travis County | 2026-11-23 | USD 135,000 |
+| [Architect Software Engineer](https://www.adzuna.com/land/ad/5994772344?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16) | Housecall Pro | Bee Cave, Travis County | 2026-12-08 | n/a |
+| [Staff Software Engineer](https://www.adzuna.com/land/ad/5996233668?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=3DEFFA7812012CFBA687245655CD15B220ED94EE) | dbt Labs | Bee Cave, Travis County | 2026-12-09 | n/a |
+| [Principal Software Engineer](https://www.adzuna.com/land/ad/5994422570?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=63B44792F286656440A774E891C2791392ECF23C) | Jobot | Austin, Travis County | 2026-12-08 | USD 200,000 |
+| [Java Software Engineer](https://www.adzuna.com/land/ad/5996234281?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F) | Charles Schwab | Bee Cave, Travis County | 2026-12-09 | n/a |
+| [Senior Software Engineer, Orchestration](https://www.adzuna.com/land/ad/5988225894?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=40AC158D593C42797A60AA3CA9BF05CACFA93097) | dbt Labs | Bee Cave, Travis County | 2026-12-03 | n/a |
+| [Senior Staff Software Engineer](https://www.adzuna.com/land/ad/5994772126?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E) | Housecall Pro | Bee Cave, Travis County | 2026-12-08 | n/a |
+| [Wireless Software Engineer](https://www.adzuna.com/land/ad/5989978241?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=C4BF270DDF0C38184876F591398B439EE3CED0D8) | Rapsys Technologies | Bee Cave, Travis County | 2026-12-04 | n/a |
+| [Wireless Software Engineer](https://www.adzuna.com/land/ad/5989975507?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E) | Congensys Corp. | Bee Cave, Travis County | 2026-12-04 | n/a |
+| [Wireless Software Engineer](https://www.adzuna.com/land/ad/5993735106?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=C32B515D653F5867B22031DD6F359542E21D593B) | SIGNin Solutions Inc. | Bee Cave, Travis County | 2026-12-07 | n/a |
+| [Principal Platform Software Engineer](https://www.adzuna.com/land/ad/5989973342?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77) | Oracle Corporation | Bee Cave, Travis County | 2026-12-04 | n/a |
+| [Principal Software Engineer - Infrastructure Platform](https://www.adzuna.com/land/ad/5983861431?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A) | Procore | Bee Cave, Travis County | 2026-11-30 | n/a |
+| [Senior Principal Software Engineer, Ruby](https://www.adzuna.com/land/ad/5983861164?se=Jv-m_tX38RG8Ctlrx-Lg7w&utm_medium=api&utm_source=adef5351&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF) | Procore | Bee Cave, Travis County | 2026-11-30 | n/a |

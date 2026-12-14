@@ -54,3 +54,28 @@ def models_used():
         "batch": f"groq/{config.BATCH_MODEL}",
         "fallback": f"google/{config.GEMINI_MODEL}" if os.getenv("GOOGLE_API_KEY") else "none (GOOGLE_API_KEY not set)",
     }
+
+
+def check_models():
+    """Send a tiny message to each model so a wrong or retired model name shows up immediately."""
+    checks = [("main", lambda: get_groq(config.MAIN_MODEL)),
+              ("batch", lambda: get_groq(config.BATCH_MODEL)),
+              ("fallback", get_gemini)]
+    results = {}
+    for name, make in checks:
+        try:
+            model = make()
+            if model is None:
+                results[name] = "skipped (GOOGLE_API_KEY not set)"
+                continue
+            model.invoke("Reply with the word OK.")
+            results[name] = "OK"
+        except Exception as error:
+            results[name] = f"FAILED: {type(error).__name__}: {str(error)[:120]}"
+    return results
+
+
+def fallback_used(trace):
+    """True if any step in the run had to use a fallback because an LLM call failed."""
+    signs = ("LLM failed", "keyword_fallback", "no tool call", "tool-calling model error")
+    return any(sign in step for step in trace for sign in signs)

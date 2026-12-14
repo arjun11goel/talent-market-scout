@@ -1,6 +1,6 @@
 # Talent Market Scout: write-up
 
-Arjun Goel · LangGraph, LangChain, Groq (Llama 3.3 70B / 3.1 8B), Gemini fallback, Adzuna, Pydantic, Streamlit
+Arjun Goel · LangGraph, LangChain, Groq (GPT-OSS 120B / 20B), Gemini fallback, Adzuna, Pydantic, Streamlit
 
 ## Architecture
 

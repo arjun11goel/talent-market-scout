@@ -7,13 +7,13 @@ load_dotenv()
 
 # ---------- LLM models (all free tier) ----------
 # Main model: understands the request, plans the search, calls the tool, writes the brief
-MAIN_MODEL = os.getenv("GROQ_MAIN_MODEL", "llama-3.3-70b-versatile")
+MAIN_MODEL = os.getenv("GROQ_MAIN_MODEL", "openai/gpt-oss-120b")
 
 # Batch model: smaller and cheaper, only extracts skills from postings (runs many times)
-BATCH_MODEL = os.getenv("GROQ_BATCH_MODEL", "llama-3.1-8b-instant")
+BATCH_MODEL = os.getenv("GROQ_BATCH_MODEL", "openai/gpt-oss-20b")
 
 # Fallback model: used when Groq fails or returns malformed output
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 # ---------- Agent rules ----------
 MAX_CLARIFY_ROUNDS = 2      # ask the user at most 2 times, then continue with assumptions

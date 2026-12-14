@@ -122,3 +122,13 @@ def test_memory_remembers_currency_across_runs(app, monkeypatch):
     app.invoke({"raw_request": "Data Analyst, Bangalore, in USD"}, new_config(user="arjun"))
     result = app.invoke({"raw_request": "Data Analyst, Bangalore"}, new_config(user="arjun"))  # new thread
     assert any("saved preference" in a for a in result["assumptions"])
+
+
+def test_llm_failure_asks_instead_of_guessing(app, monkeypatch):
+    def broken_llm(prompt, schema, inputs, which="main"):
+        raise RuntimeError("model not found")
+    monkeypatch.setattr(nodes, "call_structured", broken_llm)
+    cfg = new_config()
+    app.invoke({"raw_request": "Engineer, Hyderabad"}, cfg)
+    pending = get_pending_interrupt(app, cfg)
+    assert pending["type"] == "clarify"          # no silent guess of country "us"

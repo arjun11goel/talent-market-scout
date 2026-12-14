@@ -1,96 +1,180 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "country_code": "us",
-  "generated_at": "2026-12-14 17:35",
-  "summary": "Found 50 relevant postings for Data Analyst in Bangalore. ",
+  "country_code": "in",
+  "generated_at": "2026-12-14 21:17",
+  "summary": "Bangalore’s Data Analyst market shows solid activity with 60 recent postings, 23 of which appeared in the last week. Salary data is sparse—only 4 postings reveal pay, with a median of INR 1.525 M—while the most sought‑after skills are Data Analytics, Data Quality and SQL.",
   "key_numbers": {
-    "postings_analysed": 50,
-    "live_postings_reported_by_api": 16074,
-    "unique_employers": 7,
-    "posted_last_7_days": 46,
-    "posted_last_30_days": 48,
-    "median_age_days": 0.0,
-    "salary_currency": "USD",
+    "postings_analysed": 60,
+    "live_postings_reported_by_api": 61,
+    "unique_employers": 53,
+    "posted_last_7_days": 23,
+    "posted_last_30_days": 60,
+    "median_age_days": 10.0,
+    "salary_currency": "INR",
     "salary_period": "per year",
-    "salary_postings_used": 2,
-    "salary_median": 103900,
-    "salary_p25": 88350,
-    "salary_p75": 119450,
-    "pay_disclosure_pct": 4.0,
-    "api_estimated_salary_postings": 48
+    "salary_postings_used": 4,
+    "salary_median": 1525000,
+    "salary_p25": 1237500,
+    "salary_p75": 1687500,
+    "pay_disclosure_pct": 6.7,
+    "api_estimated_salary_postings": 0
   },
   "insights": [
     {
       "dimension": "Demand",
-      "finding": "50 relevant postings from 7 employers; 46 posted in the last 7 days.",
-      "postings_behind": 50,
+      "finding": "Strong recent demand with 23 new postings in the last 7 days.",
+      "postings_behind": 23,
+      "confidence": "Medium"
+    },
+    {
+      "dimension": "Demand",
+      "finding": "Broad employer interest: 53 unique employers posted 60 openings.",
+      "postings_behind": 53,
       "confidence": "High"
     },
     {
       "dimension": "Compensation",
-      "finding": "Median pay USD 103,900 per year from 2 postings that disclose pay.",
-      "postings_behind": 2,
+      "finding": "Only 4 postings (6.7%) disclosed salary; median pay is INR 1,525,000 per year.",
+      "postings_behind": 4,
       "confidence": "Low"
     },
     {
       "dimension": "Skills",
-      "finding": "Power BI is the most requested skill (6 postings).",
-      "postings_behind": 6,
+      "finding": "Data Analytics is the top‑requested skill, appearing in 4 postings (6.7%).",
+      "postings_behind": 4,
+      "confidence": "Low"
+    },
+    {
+      "dimension": "Skills",
+      "finding": "SQL features in 3 postings (5.0%) as a core technical requirement.",
+      "postings_behind": 3,
       "confidence": "Low"
     }
   ],
   "recommendations": {
     "job_title": "Data Analyst",
-    "salary_band": "USD 88,350 - USD 119,450 per year (middle 50% of 2 postings that disclose pay; median USD 103,900)",
+    "salary_band": "INR 1,237,500 - INR 1,687,500 per year (middle 50% of 4 postings that disclose pay; median INR 1,525,000)",
     "top_skills": [
-      "Power BI",
-      "Tableau"
+      "Data Analytics",
+      "Data Quality",
+      "SQL",
+      "Dashboards",
+      "Reporting"
     ]
   },
   "hiring_outlook": {
     "rating": "Favourable",
-    "reason": "Moderate demand (50 postings) with standard pay levels."
+    "reason": "23 postings in the past week across 53 employers indicate ample talent supply for a common Data Analyst role."
   },
   "top_skills": [
     {
-      "skill": "Power BI",
-      "postings": 6,
-      "pct_of_postings": 12.0
+      "skill": "Data Analytics",
+      "postings": 4,
+      "pct_of_postings": 6.7
     },
     {
-      "skill": "Tableau",
-      "postings": 6,
-      "pct_of_postings": 12.0
+      "skill": "Data Quality",
+      "postings": 3,
+      "pct_of_postings": 5.0
+    },
+    {
+      "skill": "SQL",
+      "postings": 3,
+      "pct_of_postings": 5.0
+    },
+    {
+      "skill": "Dashboards",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Reporting",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "AI",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Regulatory Reporting",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Data Management",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Planview Platform",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Data & Reporting",
+      "postings": 2,
+      "pct_of_postings": 3.3
+    },
+    {
+      "skill": "Version Control",
+      "postings": 1,
+      "pct_of_postings": 1.7
+    },
+    {
+      "skill": "Power BI",
+      "postings": 1,
+      "pct_of_postings": 1.7
+    },
+    {
+      "skill": "DAX",
+      "postings": 1,
+      "pct_of_postings": 1.7
+    },
+    {
+      "skill": "Power Query",
+      "postings": 1,
+      "pct_of_postings": 1.7
+    },
+    {
+      "skill": "LGD",
+      "postings": 1,
+      "pct_of_postings": 1.7
     }
   ],
   "top_employers": [
     {
-      "employer": "Rural King",
-      "postings": 39
+      "employer": "Eurofins GSC IT DC",
+      "postings": 3
     },
     {
-      "employer": "Workada",
-      "postings": 6
+      "employer": "Smiths Detection",
+      "postings": 2
     },
     {
-      "employer": "Mom's Meals",
+      "employer": "Target",
+      "postings": 2
+    },
+    {
+      "employer": "Euromonitor",
+      "postings": 2
+    },
+    {
+      "employer": "JPMorganChase",
+      "postings": 2
+    },
+    {
+      "employer": "BlackRock",
+      "postings": 2
+    },
+    {
+      "employer": "Time Hack Consulting",
       "postings": 1
     },
     {
-      "employer": "Capital One",
-      "postings": 1
-    },
-    {
-      "employer": "Guidehouse",
-      "postings": 1
-    },
-    {
-      "employer": "Medical City Healthcare",
-      "postings": 1
-    },
-    {
-      "employer": "Vantor",
+      "employer": "Aditi Tech Consulting Private Limited",
       "postings": 1
     }
   ],
@@ -99,490 +183,572 @@
     "plan_review": "not reviewed (plan review turned off)",
     "search_plan": {
       "title_variants": [
-        "Data Analyst"
+        "Data Analyst",
+        "Business Data Analyst",
+        "Data Insights Analyst",
+        "Data Reporting Analyst"
       ],
-      "location": "",
-      "max_days_old": 90,
+      "location": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
       "target_postings": 100,
-      "country_code": "us",
-      "search_in": "anywhere"
+      "search_in": "title"
     },
-    "fetch_attempts": 3,
-    "broadening_steps": [
-      "Broaden 1: date range -> last 60 days, titles without seniority words",
-      "Broaden 2: location 'Bangalore' -> whole country, last 90 days, search full text"
-    ],
-    "postings_fetched_total": 50,
-    "postings_analysed": 50,
-    "assumptions": [
-      "Intake LLM failed (NotFoundError); split the request on the comma instead."
-    ],
+    "fetch_attempts": 1,
+    "broadening_steps": [],
+    "postings_fetched_total": 61,
+    "postings_analysed": 60,
+    "assumptions": [],
     "warnings": [
-      "Only 2 postings disclose pay; the salary range is thin evidence.",
-      "48 postings only had an Adzuna-estimated salary; these were excluded from pay figures.",
-      "2 batch(es) used keyword matching because the LLM failed.",
-      "Search was broadened to the whole country, so some postings are outside the requested location.",
-      "Jobs API issue handled: tool-calling model error: NotFoundError",
-      "Jobs API issue handled: tool-calling model error: GoogleModelNotFoundError",
-      "Jobs API issue handled: tool-calling model error: NotFoundError",
-      "Brief LLM failed (NotFoundError); used a template brief from the numbers."
+      "Only 4 postings disclose pay; the salary range is thin evidence.",
+      "1 batch(es) used keyword matching because the LLM failed."
     ],
     "models_used": {
-      "main": "groq/llama-3.3-70b-versatile",
-      "batch": "groq/llama-3.1-8b-instant",
-      "fallback": "google/gemini-2.5-flash"
+      "main": "groq/openai/gpt-oss-120b",
+      "batch": "groq/openai/gpt-oss-20b",
+      "fallback": "google/gemini-3.8-flash"
     }
   },
   "evidence": [
     {
-      "id": "5989790754",
+      "id": "5969568911",
       "title": "Data Analyst",
-      "company": "Workada",
-      "location": "Boulder, Boulder County",
-      "created": "2026-12-04",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-18",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5989790754?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=AE53A528AB80AF50B64C13E735EB4FA0C62EC1A1"
+      "url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5998626736",
-      "title": "Freelance Data Analyst",
-      "company": "Workada",
-      "location": "US",
-      "created": "2026-12-10",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5998626736?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=A16039F15C6EFD78D093FA3B32D1651B5EE8696A"
-    },
-    {
-      "id": "5998616183",
-      "title": "Data Analyst (Tableau)",
-      "company": "Workada",
-      "location": "US",
-      "created": "2026-12-10",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5998616183?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CB2315CF5676E7E31838871249D7B6347CEBEB21"
-    },
-    {
-      "id": "5998657486",
-      "title": "Data Analyst (Tableau)",
-      "company": "Workada",
-      "location": "Portland, Cumberland County",
-      "created": "2026-12-10",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5998657486?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CBA69D86C9F576E4A18818ED279C1494199835F3"
-    },
-    {
-      "id": "6003370329",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Herborn, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370329?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=70FF9C5543D823C1203D0B15A259957EEF9989BD"
-    },
-    {
-      "id": "6003370338",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Greenup, Cumberland County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370338?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=5210CCF5C2986ED1AFF855F3D93390CF9D791EB0"
-    },
-    {
-      "id": "6003363478",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Gays, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363478?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=10BF7794A0FF91AB62AD57214509A1FFDC1654E7"
-    },
-    {
-      "id": "6003363480",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Lerna, Coles County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363480?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=0E73A669821AD1C019DA0EC44EC9C1C8FBC86048"
-    },
-    {
-      "id": "6003363488",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Mattoon, Coles County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363488?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=CD1DD0F2A94D6A2F76DCF23A8032776FDB498021"
-    },
-    {
-      "id": "6003363643",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Tuscola, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363643?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=9B076DE01EE0A9F79BD2864F361824711A6BF682"
-    },
-    {
-      "id": "6003363473",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Montrose, Effingham County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363473?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=397DA2E1CC117B0612F3C3C9131E8703445213F1"
-    },
-    {
-      "id": "6003363472",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Sumpter, Cumberland County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363472?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=7EA07232B0E63407AD77C0605EC9A93334195B0C"
-    },
-    {
-      "id": "6003370324",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Stewardson, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370324?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=5DA7BFB6A4ADFEF0BC3C4D43D15CA20B3BEF48A4"
-    },
-    {
-      "id": "6003368433",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Arthur, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368433?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=090B78649956CECD805DD4DEAC2C8A4987BE9A2C"
-    },
-    {
-      "id": "6003368442",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Teutopolis, Effingham County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368442?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=E5B4D3DD9972B0F9E787AFB60996BAAEB0F4C8C2"
-    },
-    {
-      "id": "6003368953",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Bethany, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368953?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=D3680AA3D825CC328CE5376C83F77B6DE85113F6"
-    },
-    {
-      "id": "6003363644",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Sigel, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363644?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=93986840557DB91076EBFA0CCEC714B877733299"
-    },
-    {
-      "id": "6003363474",
-      "title": "ERP Data Analyst",
-      "company": "Rural King",
-      "location": "Shelbyville, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363474?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=97B0CA8AB055EFC1CF672ADF3D6F0B44CD078F0E"
-    },
-    {
-      "id": "6003372182",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Sigel, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003372182?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=092A33DECE41942B7B7A331A3A6B2567AFF4441E"
-    },
-    {
-      "id": "6003372137",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Sumpter, Cumberland County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003372137?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=6A21EFAB3742835193643E10CF43A3042D928BC7"
-    },
-    {
-      "id": "6003372184",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Findlay, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003372184?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=01388341E2249C13028E32AA200E6370F50AC27F"
-    },
-    {
-      "id": "6003372086",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Charleston, Coles County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003372086?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=2A051FC1892B288142FC45C7C151D3C4BCDF4B48"
-    },
-    {
-      "id": "6003372100",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Stewardson, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003372100?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=822D3A9142394A1D9BC993D11D87C015B6469A37"
-    },
-    {
-      "id": "6003370748",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Hindsboro, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370748?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=1AC26207654E7955A0B5FABD39201110FFD871E5"
-    },
-    {
-      "id": "6003370666",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Sullivan, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370666?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=0A6176A0A242C0A1814117F655D4B42D7BEC9B84"
-    },
-    {
-      "id": "6003370652",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Mattoon, Coles County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370652?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=D1A20B6BE4FF819A924E38DFA37A940158CCC2C2"
-    },
-    {
-      "id": "6003370667",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Lake Sara, Effingham County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370667?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=C7C6E0E671FDAC44C3AACBCB92C49287EB508811"
-    },
-    {
-      "id": "6003370744",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Camargo, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370744?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=80E9700BE79D12EA9EF496DEC902443FC715D1A5"
-    },
-    {
-      "id": "6003370696",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Tuscola, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370696?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=7BF68BC30E95F92B15314619C8051CA1668A0770"
-    },
-    {
-      "id": "6003363527",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Pesotum, Champaign County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363527?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=329840E2E37498276991503C2D3EF7B8B15C2D8B"
-    },
-    {
-      "id": "6003363793",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Parker, Clark County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363793?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=70C3AD569AE13D525D904B1C738DE70FE1DD4426"
-    },
-    {
-      "id": "6003370658",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Montrose, Effingham County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370658?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=FC8A2024DDAA183415BDB3ADA67FE273672D9BC6"
-    },
-    {
-      "id": "6003370753",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Herborn, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370753?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=11C6D6F1F5DE3C372178E5BFE82BEAF7ED7EBC3B"
-    },
-    {
-      "id": "6003370693",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Arthur, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003370693?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=F9CC27C6C5388C445FF4851698FB5BD66364E5B7"
-    },
-    {
-      "id": "6003368614",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Teutopolis, Effingham County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368614?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=3D1B43808E2023A68FFE8FE13A34FCADBF4E125B"
-    },
-    {
-      "id": "6003368444",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Gays, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368444?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=0EFEE35D1214FFDE38DC8F37BFE7638F60352450"
-    },
-    {
-      "id": "6003368620",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Shelbyville, Shelby County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368620?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=FC41015544EA7863779CF8E166FD31578E4D2499"
-    },
-    {
-      "id": "6003368612",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Lovington, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368612?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=E02B167AB123522E7172122F175B6EDE7125B857"
-    },
-    {
-      "id": "6003368968",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Neoga, Cumberland County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368968?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=4C2C6E29923F177A97C44AC50A4A450BEC2A537B"
-    },
-    {
-      "id": "6003363671",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Kansas, Edgar County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363671?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=7E06B7F1AEB66D08877E79646821F019780837D1"
-    },
-    {
-      "id": "6003363744",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Arcola, Douglas County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003363744?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=F45E97A3BEDF4D15294DC14074542FC147F8FC7C"
-    },
-    {
-      "id": "6003368619",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Bethany, Moultrie County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368619?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=0810E1A49C07DF411C118F05B7D3765A2F49228A"
-    },
-    {
-      "id": "6003368967",
-      "title": "Inventory Data Analyst",
-      "company": "Rural King",
-      "location": "Cottonwood, Cumberland County",
-      "created": "2026-12-14",
-      "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/6003368967?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=93B4670596D39590110274A7BE81B41DEC55DF9B"
-    },
-    {
-      "id": "5984351062",
-      "title": "Sr Data Analyst",
-      "company": "Mom's Meals",
-      "location": "Ankeny, Polk County",
+      "id": "5983734064",
+      "title": "Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
       "created": "2026-12-01",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/details/5984351062?utm_medium=api&utm_source=adef5351"
+      "url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5959055800",
-      "title": "Manager, Data Analyst - Human Resources",
-      "company": "Capital One",
-      "location": "Capitol, Richmond",
-      "created": "2026-11-09",
+      "id": "5987233012",
+      "title": "Sr. Data Analyst",
+      "company": "Time Hack Consulting",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": 1600000,
+      "url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996767200",
+      "title": "Senior Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-10",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5959055800?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=6AB41BF2A16EFD7435682BC623A3D6AEF56B1FF0"
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "6003205564",
-      "title": "Data Analyst I",
-      "company": "Guidehouse",
-      "location": "Fort Monroe, Hampton City",
+      "id": "5988869393",
+      "title": "Senior Data Analyst",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5972408749",
+      "title": "Data Analyst",
+      "company": "Aditi Tech Consulting Private Limited",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-20",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5972370915",
+      "title": "Data Analyst",
+      "company": "Gururo",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-20",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5987239980",
+      "title": "Data Analyst",
+      "company": "ascendion",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5979238099",
+      "title": "Data Analyst",
+      "company": "Zimmer Biomet",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-26",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5989783492",
+      "title": "Data Analyst",
+      "company": "India’s first online school",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5982300432",
+      "title": "Data Analyst",
+      "company": "IBM",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-29",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5995666089",
+      "title": "Data Analyst",
+      "company": "Danaher Corporation",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6000805227",
+      "title": "Data Analyst",
+      "company": "Kyndryl",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6000804540",
+      "title": "Data Analyst",
+      "company": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6001461608",
+      "title": "Data Analyst",
+      "company": "Cisco",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6002220974",
+      "title": "Data Analyst",
+      "company": "Target",
+      "location": "Bangalore, Karnataka",
       "created": "2026-12-13",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/details/6003205564?utm_medium=api&utm_source=adef5351"
+      "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5998645868",
-      "title": "Data Analyst",
-      "company": "Workada",
-      "location": "Aurora, Arapahoe County",
-      "created": "2026-12-10",
+      "id": "5973111570",
+      "title": "AI Data Analyst",
+      "company": "Rockwell Automation",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-20",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5998645868?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=ED38F544481AF6816A8EB0342A6329E1F419F5F7"
+      "url": "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5998658442",
-      "title": "Data Analyst",
-      "company": "Workada",
-      "location": "Savannah, Chatham County",
-      "created": "2026-12-10",
+      "id": "5970531286",
+      "title": "Senior Data Analyst",
+      "company": "Noora Health",
+      "location": "Indiranagar, Bangalore",
+      "created": "2026-11-18",
       "annual_salary": null,
-      "url": "https://www.adzuna.com/land/ad/5998658442?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=5DA5008E4B19B78BC5615CE2C1964FA109ACE686"
+      "url": "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5934493998",
-      "title": "Cryptocurrency Data Analyst",
-      "company": "Medical City Healthcare",
-      "location": "Fort Worth, Tarrant County",
-      "created": "2026-10-19",
-      "annual_salary": 72800,
-      "url": "https://www.adzuna.com/land/ad/5934493998?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=42B3A9B9AF9DB1837F29877B8508ED4356B5C0C6"
+      "id": "5986177203",
+      "title": "(Senior) Data Analyst",
+      "company": "Euromonitor",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=adef5351"
     },
     {
-      "id": "5993859628",
-      "title": "Big Data Analyst",
-      "company": "Vantor",
-      "location": "Herndon, Fairfax County",
+      "id": "5987462482",
+      "title": "Senior Data Analyst",
+      "company": "Target",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5991319463",
+      "title": "Data Analyst- Finance",
+      "company": "Paytm",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-05",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5990723811",
+      "title": "Senior Data Analyst",
+      "company": "Epsilon",
+      "location": "Ramakrishna Hegde Nagar, Bangalore",
+      "created": "2026-12-05",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5994548741",
+      "title": "Senior Data Analyst",
+      "company": "7-Eleven Global Solution Center – India",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-08",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5983333533",
+      "title": "DATA ANALYST L3",
+      "company": "Wipro",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-30",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5983333533?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996252513",
+      "title": "Data Analyst II",
+      "company": "MiQ",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5997996462",
+      "title": "Senior Data Analyst",
+      "company": "Scripbox",
+      "location": "Richmond Town, Bangalore",
+      "created": "2026-12-10",
+      "annual_salary": 1450000,
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6000814523",
+      "title": "Sr. Data Analyst",
+      "company": "Stanley Black and Decker",
+      "location": "Koramangala, Bangalore",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6000814523?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5975254354",
+      "title": "Blockchain Reference Data Analyst",
+      "company": "Lukka",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-22",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6000805333",
+      "title": "Clinical Data Analyst II",
+      "company": "Labcorp",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5993596793",
+      "title": "Data Operation Analyst",
+      "company": "Acme Services Private Limited",
+      "location": "Richmond Town, Bangalore",
+      "created": "2026-12-08",
+      "annual_salary": 1950000,
+      "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5993508417",
+      "title": "Data Analyst-IDI-CSR COE",
+      "company": "Sattva Consulting",
+      "location": "Bangalore, Karnataka",
       "created": "2026-12-07",
-      "annual_salary": 135000,
-      "url": "https://www.adzuna.com/land/ad/5993859628?se=3qIzqbb38RGaSoDw4Q31Ug&utm_medium=api&utm_source=adef5351&v=75230EA5D1227CE771166F48FC349E2BBB7E25C1"
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6001429083",
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "company": "Future Standard",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5967974292",
+      "title": "Business Analyst Data Analyst JobID JC0015828",
+      "company": "WLEN WorldJobs LLP",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-16",
+      "annual_salary": 600000,
+      "url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996926719",
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "company": "Schneider Electric",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-10",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5972595057",
+      "title": "Data Analyst and Auditor Support - Environment Health and Safety",
+      "company": "3M",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-20",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5972595057?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5970562569",
+      "title": "Data Science Analyst",
+      "company": "eBay",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-18",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5970562569?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5987835937",
+      "title": "Data Management Analyst",
+      "company": "Weekday AI",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5987835937?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5986479610",
+      "title": "Data Visualization - Analyst",
+      "company": "JPMorganChase",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5986479610?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5989786317",
+      "title": "Data Management Analyst",
+      "company": "Weekday",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5993356835",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "company": "Euromonitor",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-07",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5988271203",
+      "title": "Senior Data Governance Analyst",
+      "company": "Finastra Technology",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5988271203?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996255177",
+      "title": "Salesforce Data & Reporting Analyst",
+      "company": "Cushman & Wakefield",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5984919007",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "company": "State Street",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5965395340",
+      "title": "Sr. Data Research Analyst II",
+      "company": "RELX INC",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-14",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5965395340?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5985833675",
+      "title": "Data Science Analyst - Cigna Healthcare",
+      "company": "The Cigna Group",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5985833675?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5994272064",
+      "title": "ANALYST DATA & INSIGHTS",
+      "company": "TE Connectivity",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-08",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5994272064?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996267978",
+      "title": "Analyst, Data Management",
+      "company": "BlackRock",
+      "location": "Richmond Town, Bangalore",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5996267978?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5999171090",
+      "title": "Analyst, Data Management",
+      "company": "BlackRock",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-11",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5999171090?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5987462363",
+      "title": "Analyst-Data Science",
+      "company": "American Express",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-03",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5987462363?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5983333916",
+      "title": "Data Management Analyst (EMEA Time Zone)",
+      "company": "Qualcomm",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-30",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5983333916?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5989225267",
+      "title": "Senior Analyst, Data Automation",
+      "company": "J&J Family of Companies",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5989225267?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5989815714",
+      "title": "Senior Analyst, Data Automation",
+      "company": "Johnson & Johnson",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5989815714?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5998119869",
+      "title": "GIS Analyst - Data Solutions",
+      "company": "Azira",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-10",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5979867013",
+      "title": "Lead Data Management Analyst(UR Regulatory Reporting) - R01571480",
+      "company": "Brillio",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-26",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5979867013?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5989807319",
+      "title": "Technical Business Analyst – Data & Digital",
+      "company": "Resmed",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5989807319?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5978634946",
+      "title": "Data Management Financial Controller-Analyst",
+      "company": "JPMorganChase",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-25",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5978634946?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6002220781",
+      "title": "Senior Analyst, EDT Data Operations",
+      "company": "Stryker",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6002220781?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5966103129",
+      "title": "Analyst Planview Platform Data & Reporting",
+      "company": "Magna International",
+      "location": "Rameshnagar, Bangalore",
+      "created": "2026-11-14",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/5966103129?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6002207421",
+      "title": "Analyst Planview Platform Data & Reporting",
+      "company": "Magna International, Inc",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.in/details/6002207421?utm_medium=api&utm_source=adef5351"
     }
   ]
 }

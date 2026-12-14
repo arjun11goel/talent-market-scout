@@ -64,8 +64,8 @@ flowchart TD
 - **Salaries are put on one basis.** Hourly values are multiplied by 2080 and monthly by 12, so everything
   is annual in the local currency. Skills are counted once per posting, and spelling variants are merged
   (Postgres / PostgreSQL, PowerBI / Power BI).
-- **Two Groq models.** Llama 3.3 70B handles intake, planning, tool calls and the brief. Skill extraction
-  runs once per batch, so it uses Llama 3.1 8B, which has a much bigger free daily budget. Gemini is the fallback.
+- **Two Groq models.** GPT-OSS 120B handles intake, planning, tool calls and the brief. Skill extraction
+  runs once per batch, so it uses the smaller GPT-OSS 20B, which is faster and cheaper on the free tier. Gemini is the fallback.
 - **Nothing should crash the run.** The tool retries rate limits and timeouts and returns errors as data.
   LLM calls retry, then fall back to Gemini, then to keyword matching or a template brief. Whatever
   fallback was used is listed in the brief's run notes.
@@ -95,7 +95,7 @@ across runs for the same user id.
 
 ## Stack
 
-Python 3.12, LangGraph, LangChain, Groq (Llama 3.3 70B + Llama 3.1 8B), Gemini as fallback, Adzuna API,
+Python 3.12, LangGraph, LangChain, Groq (GPT-OSS 120B + GPT-OSS 20B), Gemini 3.8 Flash as fallback, Adzuna API,
 Pydantic, Streamlit, pytest, LangSmith for tracing. Everything runs on free tiers.
 
 ```
@@ -139,7 +139,7 @@ Fill in `.env`, then:
 python main.py "Data Analyst, Bangalore"            # clear request, no questions
 python main.py "Engineer, Texas" --review-plan      # asks questions, then shows the plan
 streamlit run app.py                                # web app
-python -m pytest -q                                 # 19 tests, no keys needed
+python -m pytest -q                                 # 20 tests, no keys needed
 ```
 
 Each run writes `brief.json`, `brief.md` and `run_log.md` to `outputs/`. `--save-sample <folder>` copies

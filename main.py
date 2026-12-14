@@ -14,6 +14,7 @@ from langgraph.types import Command
 
 from src.config import MAX_CONCURRENCY
 from src.graph import build_graph, get_pending_interrupt
+from src.llm import check_models, fallback_used, models_used
 
 # Windows terminals: make sure symbols like "–" print correctly
 try:
@@ -85,7 +86,14 @@ def main():
     parser.add_argument("--save-sample", help="Copy the brief + run log into this folder")
     parser.add_argument("--user", default="default", help="User id for long-term memory (preferences)")
     parser.add_argument("--graph", action="store_true", help="Only write the graph diagram and exit")
+    parser.add_argument("--check", action="store_true", help="Check that every model name works and exit")
     args = parser.parse_args()
+
+    if args.check:
+        names = models_used()
+        for name, result in check_models().items():
+            print(f"{name:9} {names[name]:40} {result}")
+        return
 
     app = build_graph()
     if args.graph:
@@ -117,6 +125,9 @@ def main():
     for i, step in enumerate(state.get("trace", []), 1):
         print(f"  {i}. {step}")
     print(f"\n✅ Brief saved to {state['output_dir']} (brief.json, brief.md, run_log.md)")
+    if fallback_used(state.get("trace", [])):
+        print("⚠️  Some LLM steps failed and used a fallback (see the steps above). "
+              "Run `python main.py --check` to test the model names.")
 
     if args.save_sample:
         save_sample(state["output_dir"], args.save_sample)

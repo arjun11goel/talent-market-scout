@@ -54,11 +54,14 @@ def intake(state, config, *, store):
         })
     except Exception as error:
         # LLM completely failed: simple "role, location" split so the run can continue
+        # LLM failed: split "role, location" but do NOT guess the country -> ask the user instead
         parts = [p.strip() for p in raw.split(",")]
         req = HiringRequest(role=parts[0], location=parts[1] if len(parts) > 1 else "",
-                            country_code=preferences.get("country_code", "us"),
-                            is_clear=len(parts) > 1, questions=[])
-        assumptions.append(f"Intake LLM failed ({type(error).__name__}); split the request on the comma instead.")
+                            country_code="", is_clear=False,
+                            questions=["Which exact job role do you mean?",
+                                       "Which city and country should I search?"])
+        assumptions.append(f"Intake LLM failed ({type(error).__name__}: {str(error)[:80]}); "
+                           f"used a simple fallback. Check the model names with: python main.py --check")
 
     country = (req.country_code or "").lower().strip()
     questions = [q for q in req.questions if q.strip()][:3]

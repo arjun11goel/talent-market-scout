@@ -19,6 +19,7 @@ from langgraph.types import Command
 
 from src.config import MAX_CONCURRENCY
 from src.graph import build_graph, get_pending_interrupt
+from src.llm import fallback_used
 
 st.set_page_config(page_title="Talent Market Scout", page_icon="🔎", layout="wide")
 
@@ -118,6 +119,10 @@ brief = state.get("brief")
 if not brief:
     st.warning("The run did not finish. Start a new run.")
     st.stop()
+
+if fallback_used(state.get("trace", [])):
+    st.warning("Some LLM steps failed and used a fallback, so this brief may be weaker than normal. "
+               "Check the trace below and run `python main.py --check`.")
 
 k = brief["key_numbers"]
 c1, c2, c3, c4 = st.columns(4)
