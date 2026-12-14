@@ -148,16 +148,12 @@ remembered. `python main.py --graph` writes the compiled graph to `docs/graph.mm
 
 To see a 200+ posting run, choose edit at the plan review and set the target to 300.
 
-**Tracing.** If `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` are set, every node, LLM call and tool
-call shows up in LangSmith under the project in `LANGSMITH_PROJECT`. No code changes are needed.
+**Tracing.** If `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` are set
 
 ![LangSmith trace of one run](docs/images/langsmith.png)
 
-**Tests.** They swap in a fake LLM and a fake Adzuna response, so they run offline. They cover both pauses,
-the retry limit, batching above 200 postings, API timeouts, salary conversion, skill merging and memory
-across runs.
 
-**Deploying.** On share.streamlit.io, point it at `app.py`, pick Python 3.12, and paste the keys from `.env`
+**Deployed.** On share.streamlit.io, point it at `app.py`, picked Python 3.12, and paste the keys from `.env`
 into Secrets in TOML form (`GROQ_API_KEY = "..."`).
 
 ## Edge cases
