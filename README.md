@@ -8,7 +8,7 @@ I built it for the Joveo AI Enablement assessment with LangGraph and LangChain. 
 ("Engineer, Texas") it stops and asks me what I meant before searching, and it can also pause so I can
 check the search plan before it spends API calls.
 
-Live app: _Streamlit link_ · Write-up: [docs/WRITEUP.md](docs/WRITEUP.md) · Example outputs: [samples/](samples/)
+Live app: [_Streamlit link_](https://talent-market.streamlit.app/) · Write-up: [docs/WRITEUP.md](docs/WRITEUP.md) · Example outputs: [samples/](samples/)
 
 ![Brief in the web app](docs/images/brief.png)
 
