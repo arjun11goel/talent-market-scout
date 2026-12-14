@@ -1,0 +1,526 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "country_code": "us",
+  "generated_at": "2026-12-14 17:37",
+  "summary": "Found 44 relevant postings for Engineer in Texas. ",
+  "key_numbers": {
+    "postings_analysed": 44,
+    "live_postings_reported_by_api": 10526,
+    "unique_employers": 18,
+    "posted_last_7_days": 29,
+    "posted_last_30_days": 44,
+    "median_age_days": 5.0,
+    "salary_currency": "USD",
+    "salary_period": "per year",
+    "salary_postings_used": 13,
+    "salary_median": 271000,
+    "salary_p25": 100000,
+    "salary_p75": 275000,
+    "pay_disclosure_pct": 29.5,
+    "api_estimated_salary_postings": 31
+  },
+  "insights": [
+    {
+      "dimension": "Demand",
+      "finding": "44 relevant postings from 18 employers; 29 posted in the last 7 days.",
+      "postings_behind": 44,
+      "confidence": "High"
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Median pay USD 271,000 per year from 13 postings that disclose pay.",
+      "postings_behind": 13,
+      "confidence": "Medium"
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Machine Learning is the most requested skill (1 postings).",
+      "postings_behind": 1,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Engineer",
+    "salary_band": "USD 100,000 - USD 275,000 per year (middle 50% of 13 postings that disclose pay; median USD 271,000)",
+    "top_skills": [
+      "Machine Learning"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Favourable",
+    "reason": "Moderate demand (44 postings) with standard pay levels."
+  },
+  "top_skills": [
+    {
+      "skill": "Machine Learning",
+      "postings": 1,
+      "pct_of_postings": 2.3
+    }
+  ],
+  "top_employers": [
+    {
+      "employer": "IBM",
+      "postings": 9
+    },
+    {
+      "employer": "On Time Hire",
+      "postings": 9
+    },
+    {
+      "employer": "Momentum Power Corporation",
+      "postings": 4
+    },
+    {
+      "employer": "*US AMR-Jones Lang LaSalle Americas, Inc.",
+      "postings": 4
+    },
+    {
+      "employer": "Raytheon",
+      "postings": 3
+    },
+    {
+      "employer": "Core Group Resources",
+      "postings": 3
+    },
+    {
+      "employer": "Obrien Engineering Inc",
+      "postings": 1
+    },
+    {
+      "employer": "RE/SPEC Inc.",
+      "postings": 1
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [],
+    "plan_review": "approved by user",
+    "search_plan": {
+      "title_variants": [
+        "Engineer"
+      ],
+      "location": "Texas",
+      "max_days_old": 30,
+      "target_postings": 100,
+      "country_code": "us",
+      "search_in": "title"
+    },
+    "fetch_attempts": 1,
+    "broadening_steps": [],
+    "postings_fetched_total": 50,
+    "postings_analysed": 44,
+    "assumptions": [
+      "Intake LLM failed (NotFoundError); split the request on the comma instead."
+    ],
+    "warnings": [
+      "31 postings only had an Adzuna-estimated salary; these were excluded from pay figures.",
+      "2 batch(es) used keyword matching because the LLM failed.",
+      "Jobs API issue handled: tool-calling model error: NotFoundError",
+      "Jobs API issue handled: tool-calling model error: GoogleModelNotFoundError",
+      "Brief LLM failed (NotFoundError); used a template brief from the numbers."
+    ],
+    "models_used": {
+      "main": "groq/llama-3.3-70b-versatile",
+      "batch": "groq/llama-3.1-8b-instant",
+      "fallback": "google/gemini-2.5-flash"
+    }
+  },
+  "evidence": [
+    {
+      "id": "6000049550",
+      "title": "Fire Protection Engineer",
+      "company": "Obrien Engineering Inc",
+      "location": "Addison, Dallas",
+      "created": "2026-12-11",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/6000049550?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5998255657",
+      "title": "Subsea Engineer",
+      "company": "Momentum Power Corporation",
+      "location": "Woodside, Houston",
+      "created": "2026-12-10",
+      "annual_salary": 100000,
+      "url": "https://www.adzuna.com/details/5998255657?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5998766548",
+      "title": "Instrumental & Control Engineer",
+      "company": "Momentum Power Corporation",
+      "location": "Woodside, Houston",
+      "created": "2026-12-10",
+      "annual_salary": 100000,
+      "url": "https://www.adzuna.com/details/5998766548?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5998255698",
+      "title": "Systems Safety Integration Engineer",
+      "company": "Momentum Power Corporation",
+      "location": "Woodside, Houston",
+      "created": "2026-12-10",
+      "annual_salary": 100000,
+      "url": "https://www.adzuna.com/details/5998255698?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5998255653",
+      "title": "Neutronics Core Design Engineer",
+      "company": "Momentum Power Corporation",
+      "location": "Woodside, Houston",
+      "created": "2026-12-10",
+      "annual_salary": 100000,
+      "url": "https://www.adzuna.com/details/5998255653?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996272928",
+      "title": "Confluent - Principal Engineer",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996272928?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=BF1E42D05BD5512307E2C5C7BE87C7C4DD19884B"
+    },
+    {
+      "id": "5996272942",
+      "title": "Confluent - Principal Engineer",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996272942?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=CDC3823E551A121D7AB861BDD93896FD30621FB3"
+    },
+    {
+      "id": "6002028525",
+      "title": "Project Engineer",
+      "company": "RE/SPEC Inc.",
+      "location": "San Antonio, Bexar County",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6002028525?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=FE9CC6BD0E339CB3BD35DAF033A3BFA6ABD0C6B5"
+    },
+    {
+      "id": "6003096387",
+      "title": "Project Engineer",
+      "company": "Montgomery Technology Systems",
+      "location": "San Antonio, Bexar County",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003096387?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=C5B00FC07046B568F332C1740D228B01B535A0CD"
+    },
+    {
+      "id": "5986416121",
+      "title": "Engineer, Project",
+      "company": "Caturus Management Services, LLC",
+      "location": "Houston, Harris County",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5986416121?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=3E99FE0DA37BEC492346E6957B6257E2D0342B27"
+    },
+    {
+      "id": "6003126238",
+      "title": "Project Engineer",
+      "company": "Hillwood Development Company LLC",
+      "location": "Fort Worth, Tarrant County",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003126238?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=314533344AA67209389CBE0D6959798845D5089E"
+    },
+    {
+      "id": "5996272888",
+      "title": "Confluent - Senior Principal Engineer",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09",
+      "annual_salary": 271000,
+      "url": "https://www.adzuna.com/land/ad/5996272888?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=DA82D0F514367032F8012F02295021B95214F72A"
+    },
+    {
+      "id": "5996205592",
+      "title": "Project Engineer - Automations",
+      "company": "ONE SHOT AUTOMATION LLC",
+      "location": "San Antonio, Bexar County",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5996205592?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=9AF6F67A9ABAD79B3FFE9E8ABF194CFE2DC25302"
+    },
+    {
+      "id": "5998472959",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Atascocita, Harris County",
+      "created": "2026-12-10",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5998472959?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=5D4F4711178AECE06DCC13EE55016158C0733F8A"
+    },
+    {
+      "id": "5990381688",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Jersey Village, Harris County",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5990381688?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=FC4BF7AF80742FF31BC63DE979DD2CE8D95E8520"
+    },
+    {
+      "id": "5995793177",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "South Houston, Harris County",
+      "created": "2026-12-09",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5995793177?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=23961805B13D739D3D9C556AD52D263EE4B620E4"
+    },
+    {
+      "id": "5985592575",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Hedwig Village, Harris County",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5985592575?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=83554004DB00D589832215E30C0055C0DC9D4E5F"
+    },
+    {
+      "id": "6000400225",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Galena Park, Harris County",
+      "created": "2026-12-11",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6000400225?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=84B55EF3074A86C6C77C481218819201CE6B2334"
+    },
+    {
+      "id": "5990100517",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Southside Place, Harris County",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5990100517?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=B7ABE7C6C07F3ADD27B118373B076E68F3373A9C"
+    },
+    {
+      "id": "6002807510",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Jacinto City, Harris County",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6002807510?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=F676336C113A2003D85CA0435D8E4C69DF68279B"
+    },
+    {
+      "id": "5985770941",
+      "title": "Project Engineer I",
+      "company": "On Time Hire",
+      "location": "Sugar Land, Fort Bend County",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5985770941?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=6DD0916787C4AC2158E37370437E18307CD5F586"
+    },
+    {
+      "id": "6002440249",
+      "title": "Senior Mechanical Engineer - Structural Engineer",
+      "company": "Raytheon",
+      "location": "Dallas, Texas",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6002440249?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=ED3F5CE3B20D1FF6268231D806B04CACD0775EC3"
+    },
+    {
+      "id": "5985328097",
+      "title": "Validation Engineer",
+      "company": "Experis",
+      "location": "Bluff Springs, Travis County",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5985328097?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5985104441",
+      "title": "Operating Engineer",
+      "company": "*US AMR-Jones Lang LaSalle Americas, Inc.",
+      "location": "Memorial, Houston",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5985104441?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5993219281",
+      "title": "Building Engineer",
+      "company": "*US AMR-Jones Lang LaSalle Americas, Inc.",
+      "location": "Willowbrook, Houston",
+      "created": "2026-12-07",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5993219281?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996273009",
+      "title": "Confluent - Principal Engineer - AI Productivity",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996273009?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=120D92F7B971A872DBFA769D78B9C632790793CC"
+    },
+    {
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09",
+      "annual_salary": 230000,
+      "url": "https://www.adzuna.com/land/ad/5996272974?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+    },
+    {
+      "id": "5996272929",
+      "title": "Confluent - Principal Engineer - AI Productivity",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996272929?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=EC84942DE22C67116D9DBEFC765B3870B92E3AB1"
+    },
+    {
+      "id": "5996272986",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "created": "2026-12-09",
+      "annual_salary": 230000,
+      "url": "https://www.adzuna.com/land/ad/5996272986?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=D0751045F091DA8EF7357088E0270AE12E888FC6"
+    },
+    {
+      "id": "5984278624",
+      "title": "Planning Engineer",
+      "company": "Core Group Resources",
+      "location": "Houston, Harris County",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5984278624?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5982701660",
+      "title": "Port Engineer",
+      "company": "Core Group Resources",
+      "location": "Port Arthur, Jefferson County",
+      "created": "2026-11-29",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5982701660?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6003400993",
+      "title": "Building Engineer",
+      "company": "*US AMR-Jones Lang LaSalle Americas, Inc.",
+      "location": "Irving, Dallas",
+      "created": "2026-12-14",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003400993?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=401076A0F47E8D6EF04E0C65978BC50D2694C567"
+    },
+    {
+      "id": "5983072109",
+      "title": "EDP - Engineer Development Program",
+      "company": "Lone Star Turbo",
+      "location": "Houston, Harris County",
+      "created": "2026-11-30",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5983072109?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=3B36B8D140C478D6B829B94FCB2160316B4D4B4C"
+    },
+    {
+      "id": "5985752584",
+      "title": "Contract - MPD Project Engineer",
+      "company": "Entrion Inc",
+      "location": "Houston, Harris County",
+      "created": "2026-12-02",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5985752584?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=457B950E5689306236A990C3001BFDB2A5E54943"
+    },
+    {
+      "id": "5989372511",
+      "title": "Telecommunication Advanced Project Engineer",
+      "company": "On Time Hire",
+      "location": "Sugar Land, Fort Bend County",
+      "created": "2026-12-04",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/5989372511?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=5FFB1956456AD3C7F96C5347AF7130D8A0056A89"
+    },
+    {
+      "id": "6002429725",
+      "title": "Mechanical Engineer II - Thermal Engineer",
+      "company": "Raytheon",
+      "location": "Dallas, Texas",
+      "created": "2026-12-13",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6002429725?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=4EBA1D57B4479AB75872454C2A9EB375CD3516BC"
+    },
+    {
+      "id": "6003486522",
+      "title": "Senior Mechanical Engineer - Structural Engineer",
+      "company": "Raytheon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-14",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003486522?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=9D2FEEF79596135BE045F711B864354AB2D80912"
+    },
+    {
+      "id": "6003274140",
+      "title": "Frontend Engineer (part-time work from home) - AI Trainer",
+      "company": "DataAnnotation",
+      "location": "College Station, Brazos County",
+      "created": "2026-12-14",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003274140?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=2842A42E55B113B1D7959D1C072664847449DC04"
+    },
+    {
+      "id": "5992114170",
+      "title": "Senior Data Engineer",
+      "company": "Dell Medical School",
+      "location": "Austin, Travis County",
+      "created": "2026-12-06",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5992114170?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5985104492",
+      "title": "Lead Operating Engineer",
+      "company": "*US AMR-Jones Lang LaSalle Americas, Inc.",
+      "location": "Memorial, Houston",
+      "created": "2026-12-01",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5985104492?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "5996272886",
+      "title": "Confluent - Principal Engineer I - Stream Governance",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996272886?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=8E424722E132EBED9731167CCA8BBFD924CD958A"
+    },
+    {
+      "id": "5996272911",
+      "title": "Confluent - Principal Engineer I - Stream Governance",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "created": "2026-12-09",
+      "annual_salary": 275000,
+      "url": "https://www.adzuna.com/land/ad/5996272911?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=E1FE58522453F7C6C5E7ED54262E724BBCCB40CC"
+    },
+    {
+      "id": "5978291748",
+      "title": "Offshore Installation Engineer",
+      "company": "Core Group Resources",
+      "location": "Houston, Harris County",
+      "created": "2026-11-25",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/details/5978291748?utm_medium=api&utm_source=adef5351"
+    },
+    {
+      "id": "6002018261",
+      "title": "CAD Engineer",
+      "company": "Aluminum Product Manufacturer, Fabricator and Finisher",
+      "location": "Waxahachie, Ellis County",
+      "created": "2026-12-12",
+      "annual_salary": null,
+      "url": "https://www.adzuna.com/land/ad/6002018261?se=aJcY3Lb38RGtX7yeciEipw&utm_medium=api&utm_source=adef5351&v=4DA3102FC5BFD50116C6FBCF4EE52FAC9EEF0CC0"
+    }
+  ]
+}
