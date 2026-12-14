@@ -1,0 +1,16 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# run outputs (samples/ IS committed, outputs/ is not)
+outputs/
+
+# never commit the assessment document
+*.pdf
