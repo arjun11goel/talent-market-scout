@@ -1,4 +1,4 @@
-<h1 align="center">🔎 Talent Market Scout</h1>
+<h1 align="center">Talent Market Scout</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
