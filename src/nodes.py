@@ -230,6 +230,13 @@ def fetch_postings(state):
     if not tool_calls:   # model did not call the tool -> call it ourselves from the plan
         notes.append("model made no tool call; used the plan directly")
         tool_calls = [{"name": "search_jobs", "args": {"title": t, "pages": 1}} for t in plan["title_variants"]]
+    else:
+        # The model chose pages; make sure every approved title variant is searched at least once
+        called = {str(c["args"].get("title", "")).strip().lower() for c in tool_calls}
+        missing = [t for t in plan["title_variants"] if t.strip().lower() not in called]
+        if missing:
+            notes.append(f"added {len(missing)} title(s) the model skipped")
+            tool_calls += [{"name": "search_jobs", "args": {"title": t, "pages": 1}} for t in missing]
 
     # 2) Run the tool calls. The plan values (location, country, dates) always win,
     #    so the search never drifts away from what the user approved.
@@ -328,7 +335,7 @@ def analyse_batch(payload):
         skills = {ps.posting_id: ps.skills for ps in result.postings if ps.posting_id in valid_ids}
         method = "llm"
     except Exception as e:
-        skills, method, error = {}, "keyword_fallback", type(e).__name__
+        skills, method, error = {}, "keyword_fallback", f"{type(e).__name__}: {str(e)[:100]}"
 
     # Any posting the LLM skipped -> simple keyword matching, so no posting is lost
     missed = [p for p in batch if p["pid"] not in skills]
@@ -339,7 +346,8 @@ def analyse_batch(payload):
         "batch_results": [{"batch_id": payload["batch_id"], "method": method, "skills": skills,
                            "keyword_filled": len(missed), "error": error}],
         "trace": [f"analyse_batch {payload['batch_id']}: {len(batch)} postings via {method}"
-                  + (f", {len(missed)} filled by keyword fallback" if missed else "")],
+                  + (f", {len(missed)} filled by keyword fallback" if missed else "")
+                  + (f" (LLM error: {error})" if error else "")],
     }
 
 

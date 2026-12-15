@@ -26,11 +26,14 @@ def structured_model(schema, which="main"):
     # Groq + Pydantic structured output. If the output is malformed, Pydantic raises -> retry.
     primary = get_groq(model_name).with_structured_output(schema).with_retry(stop_after_attempt=2)
 
+    fallbacks = []
+    # Batch calls: if the small model fails, try the bigger Groq model before leaving Groq
+    if which == "batch":
+        fallbacks.append(get_groq(config.MAIN_MODEL).with_structured_output(schema))
     gemini = get_gemini()
-    if gemini is None:
-        return primary
-    fallback = gemini.with_structured_output(schema)
-    return primary.with_fallbacks([fallback])
+    if gemini is not None:
+        fallbacks.append(gemini.with_structured_output(schema))
+    return primary.with_fallbacks(fallbacks) if fallbacks else primary
 
 
 def call_structured(prompt, schema, inputs, which="main"):

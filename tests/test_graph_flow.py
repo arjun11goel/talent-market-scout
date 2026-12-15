@@ -132,3 +132,12 @@ def test_llm_failure_asks_instead_of_guessing(app, monkeypatch):
     app.invoke({"raw_request": "Engineer, Hyderabad"}, cfg)
     pending = get_pending_interrupt(app, cfg)
     assert pending["type"] == "clarify"          # no silent guess of country "us"
+
+
+def test_titles_the_model_skips_are_still_searched(app, monkeypatch):
+    monkeypatch.setattr(tools.requests, "get", fakes.make_fake_get(per_page=50, total_pages=1))
+    monkeypatch.setattr(fakes.FakeToolModel, "invoke", lambda self, m: fakes.AIMessage(content="", tool_calls=[
+        {"name": "search_jobs", "args": {"title": "Data Analyst", "pages": 1}, "id": "only_one"}]))
+    result = app.invoke({"raw_request": "Data Analyst, Bangalore"}, new_config())
+    assert any("added 1 title(s) the model skipped" in step for step in result["trace"])
+    assert result["brief"]["key_numbers"]["postings_analysed"] == 100
